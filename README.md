@@ -1,8 +1,16 @@
 # MPPT24OS
 
-[Guia de leitura, infográfico e cuidados](GUIA.md)
+Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um servidor e experimentar aplicações de IA local.
 
-Ecossistema de projetos em Linux para observar sistemas, gerir serviços domésticos e experimentar IA local. **MPPT24 ESCUDO** é o servidor doméstico de segurança. **MPPT24 CORE** é o motor de observação, validação e decisão técnica.
+## Explorar os projetos
+
+### Publicado
+
+- **Ver o software do servidor doméstico.** O infográfico do ESCUDO pode ser visto diretamente nesta página. [Ver o MPPT24 ESCUDO](#mppt24-escudo)
+- **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
+- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação e testes. O instalador público está em preparação. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
+
+[Guias dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Como ler registos e confirmar testes](GUIA.md#como-ler-os-registos)
 
 ## MPPT24 ESCUDO
 
@@ -23,36 +31,6 @@ Neste cenário, as ferramentas são agrupadas pela sua função.
 | Cópia e restauro | Um ficheiro de ensaio foi recuperado para uma pasta de teste. | Uma soma SHA-256 igual indica que o conteúdo do ficheiro ensaiado coincide com o original. |
 
 O [arquivo visual](docs/arquivo-visual.md#como-ler-um-teste-do-escudo) inclui um ensaio repetível que cria os próprios dados de exemplo e compara o ficheiro recuperado. O [guia de leitura dos registos](GUIA.md#como-ler-um-registo-do-escudo) explica como distinguir o resultado da cópia da prova de recuperação.
-
-## Explorar os projetos
-
-### Publicado
-
-| Projeto | O que está disponível |
-| --- | --- |
-| [MPPT24OS](https://github.com/mppt24/MPPT24OS) | Portal e documentação pública do ecossistema. |
-| [MPPT24 ESCUDO](#mppt24-escudo) | Infográfico do servidor, com a data da observação indicada acima. |
-| [MPPT24 CORE](https://github.com/mppt24/mppt24-core) | Base operacional validada. A [primeira edição pública](https://github.com/mppt24/mppt24-core/commit/643ba1e856ae91cca32a62a33b329c7d947222da) inclui código-fonte, arquitetura, contratos e testes. |
-| [MPPT24 AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta) | Base de chat local validada, com calculadora, conversões e respostas por temas. |
-
-Para explorar ou testar o código publicado, começa pelo [README do CORE](https://github.com/mppt24/mppt24-core#readme).
-
-### Em evolução
-
-| Projeto | Trabalho em curso |
-| --- | --- |
-| MPPT24 CORE | Empacotamento e instalador público. |
-| [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup) | Rotinas de configuração e atualização. |
-| [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) | Verificação do ambiente e instalador. |
-| [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap) | Documentação e preparação do arranque dos componentes. |
-
-### Em avaliação
-
-O AI Hub é um protótipo para testes locais com modelos de IA. As integrações externas do AGI Absoluta continuam em avaliação.
-
-### Critério de publicação
-
-Uma versão entra na lista de entregas publicadas quando está validada e a versão a disponibilizar está identificada. Um projeto com uma base validada pode ter trabalhos em evolução em paralelo. Os ensaios em avaliação só passam a entregas depois de validados. A manutenção destina-se às correções e atualizações de versões já publicadas.
 
 ## Contribuir
 
