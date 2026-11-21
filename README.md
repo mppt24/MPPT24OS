@@ -47,6 +47,10 @@ Neste cenário, as ferramentas são agrupadas pela sua função.
 
 O [arquivo visual](docs/arquivo-visual.md#como-ler-um-teste-do-escudo) inclui um ensaio repetível que cria os próprios dados de exemplo e compara o ficheiro recuperado. O [guia de leitura dos registos](GUIA.md#como-ler-um-registo-do-escudo) explica como distinguir o resultado da cópia da prova de recuperação.
 
+## Materiais antigos neste repositório
+
+As pastas antigas guardam apontamentos, cópias de apresentações e uma maquete. Se chegaste pelo separador **Code** e abriste uma dessas pastas, o guia indica o projeto atual correspondente. [Encontrar o projeto atual a partir de uma pasta antiga](GUIA.md#materiais-antigos)
+
 ## Contribuir
 
 Para uma dúvida, sugestão ou erro público, abre um tópico no repositório do componente. Se a dúvida for sobre este índice, usa os [tópicos do MPPT24OS](https://github.com/mppt24/MPPT24OS/issues).
