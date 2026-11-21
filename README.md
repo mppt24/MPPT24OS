@@ -12,6 +12,21 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 [Guias dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Como ler registos e confirmar testes](GUIA.md#como-ler-os-registos)
 
+### Em evolução
+
+- MPPT24 CORE · Empacotamento e instalador público.
+- [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup) · Rotinas de configuração e atualização.
+- [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) · Verificação do ambiente e instalador.
+- [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap) · Documentação e preparação do arranque dos componentes.
+
+### Em avaliação
+
+O [AI Hub](https://github.com/mppt24/ai-hub-publish#testar-a-api-localmente) é um protótipo. Podes confirmar que o serviço responde localmente. Para experimentar o chat é preciso ligar ao Ollama. As integrações externas do AGI Absoluta continuam em avaliação.
+
+### Critério de publicação
+
+Uma versão entra na lista de entregas publicadas quando está validada e a versão a disponibilizar está identificada. Um projeto com uma base validada pode ter trabalhos em evolução em paralelo. Os ensaios em avaliação só passam a entregas depois de validados. A manutenção destina-se às correções e atualizações de versões já publicadas.
+
 ## MPPT24 ESCUDO
 
 O projeto junta proteção de rede, monitorização e recuperação de dados. O cenário abaixo demonstra essas funções com dados fictícios e pode ser lido sem acesso a um servidor.
@@ -34,7 +49,9 @@ O [arquivo visual](docs/arquivo-visual.md#como-ler-um-teste-do-escudo) inclui um
 
 ## Contribuir
 
-Abre uma [issue](https://github.com/mppt24/MPPT24OS/issues) para sugerir uma melhoria nesta página ou para perguntar onde colaborar. Para alterações ao código, usa o repositório do componente. Inclui o contexto necessário para reproduzir o problema e usa dados de exemplo quando a informação vier de um servidor real.
+Para uma dúvida, sugestão ou erro público, abre um tópico no repositório do componente. Se a dúvida for sobre este índice, usa os [tópicos do MPPT24OS](https://github.com/mppt24/MPPT24OS/issues).
+
+Num erro, indica o que tentaste fazer, o que esperavas e o que aconteceu. Acrescenta a versão e uma mensagem de exemplo quando isso ajudar a reproduzir. Para uma falha de segurança no CORE, usa o [canal indicado na política de segurança](https://github.com/mppt24/mppt24-core/blob/main/SECURITY.md).
 
 ## Licenças
 
