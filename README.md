@@ -1,3 +1,5 @@
+<div lang="pt-PT">
+
 # MPPT24OS
 
 Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um servidor e experimentar aplicações de IA local.
@@ -60,3 +62,5 @@ Num erro, indica o que tentaste fazer, o que esperavas e o que aconteceu. Acresc
 ## Licenças
 
 O MPPT24OS usa [MIT](LICENSE). O MPPT24 CORE usa [AGPL-3.0](https://github.com/mppt24/mppt24-core/blob/main/LICENSE). Os módulos [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup/blob/main/LICENSE) e [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer/blob/main/LICENSE) usam MIT. O AI Hub ainda não tem um ficheiro de licença publicado.
+
+</div>
