@@ -9,6 +9,16 @@ Quatro exemplos fictícios para perceber o que cada projeto ensina. Podes ler to
 | [Rust no Termux](#rust-no-termux) | Um registo simulado de verificação do ambiente |
 | [MPPT24 CORE](#mppt24-core) | Uma observação e a explicação do estado resultante |
 
+## Visita guiada
+
+Este percurso pode ser feito no navegador, mesmo num telemóvel.
+
+1. Abre o [guia de leitura de um relatório CORE](demos/ler-relatorio-core/GUIA.md). Encontra a diferença entre `OK` e `UNKNOWN`.
+2. Abre [Imagens e legendas](demos/ler-relatorio-core/arquivo-visual.md). Compara o infográfico dos passos com a ficha do resultado. A ficha mostra uma observação concluída e outra com dados em falta.
+3. Consulta a [alteração que publicou as quatro demonstrações](https://github.com/mppt24/MPPT24OS/pull/8). Em **Files changed**, podes ver os ficheiros que foram acrescentados. Em **Checks**, podes consultar a verificação automática da documentação.
+
+No fim, deves conseguir explicar por que motivo `UNKNOWN` indica informação insuficiente e localizar onde a demonstração foi publicada.
+
 ## Organizar um projeto
 
 [Guia da demonstração](demos/organizar-projeto/GUIA.md) · [Imagens e legendas](demos/organizar-projeto/arquivo-visual.md)
