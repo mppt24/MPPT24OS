@@ -6,15 +6,17 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 ## Explorar os projetos
 
-### Publicado
+### Ver no navegador
 
-- **Ver quatro demonstrações com dados fictícios.** Organização de um projeto, GitHub Desktop, Rust no Termux e leitura de um relatório CORE. [Abrir as demonstrações](docs/demonstracoes-publicas.md)
+- **Monitorização e restauro.** Vê o que um estado de serviço indica e como se confirma que um ficheiro foi recuperado. [Ver o cenário ilustrado do ESCUDO](#mppt24-escudo)
+- **Quatro demonstrações com dados fictícios.** Organizar um projeto, registar uma alteração no GitHub Desktop, interpretar um ensaio de Rust no Termux e ler um relatório do CORE. [Abrir as demonstrações](docs/demonstracoes-publicas.md)
 
-- **Perceber como funciona a monitorização e o restauro.** Vê um cenário fictício inspirado nas funções do projeto. [Ver o exemplo do ESCUDO](#mppt24-escudo)
-- **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
-- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação, testes e um instalador local validado. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
+### Experimentar no computador
 
-[Guias dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Como ler registos e confirmar testes](GUIA.md#como-ler-os-registos)
+- **AGI Absoluta.** Experimenta um protótipo de chat local com calculadora, conversor de unidades e respostas por tema. [Ver exemplos do chat](https://github.com/mppt24/mppt24-agi-absoluta#exemplos-do-chat) · [Instalar e experimentar](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
+- **MPPT24 CORE.** Corre o sistema de observação Linux num ambiente isolado e consulta os resultados dos testes. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
+
+[Consultar o catálogo dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Aprender a ler os resultados dos testes](GUIA.md#como-ler-os-registos)
 
 ### Em evolução
 
