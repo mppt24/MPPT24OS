@@ -10,13 +10,13 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 - **Ver o software do servidor doméstico.** O infográfico do ESCUDO pode ser visto diretamente nesta página. [Ver o MPPT24 ESCUDO](#mppt24-escudo)
 - **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
-- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação e testes. O instalador público está em preparação. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
+- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação, testes e um instalador local validado. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
 
 [Guias dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Como ler registos e confirmar testes](GUIA.md#como-ler-os-registos)
 
 ### Em evolução
 
-- MPPT24 CORE · Empacotamento e instalador público.
+- MPPT24 CORE · Empacotamento e instalação automática em produção.
 - [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup) · Rotinas de configuração e atualização.
 - [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) · Verificação do ambiente e instalador.
 - [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap) · Documentação e preparação do arranque dos componentes.
@@ -31,36 +31,35 @@ Uma versão entra na lista de entregas publicadas quando está validada e a vers
 
 ## MPPT24 ESCUDO
 
-O ESCUDO reúne proteção de rede, serviços privados, monitorização e cópias de segurança. O inventário visual mostra Ubuntu Server, Arch Linux e as famílias de software registadas em **21 de novembro de 2026**. Para aprender a interpretar avisos de rede, estados de serviços e resultados de cópias, consulta os [exemplos de registos do ESCUDO](GUIA.md#como-ler-um-registo-do-escudo).
+O ESCUDO reúne proteção de rede, serviços privados, monitorização e cópias de segurança. A edição de **1 de dezembro de 2026** apresenta o inventário e o estado observado nessa data. Consulta os [exemplos de registos do ESCUDO](GUIA.md#como-ler-um-registo-do-escudo) para interpretar esses resultados.
 
-[Consultar a lista de software em texto](#software-do-escudo-em-texto)
+![Infográfico do MPPT24 ESCUDO de 1 de dezembro de 2026. A lista de software, os resultados da monitorização e o estado dos restauros estão transcritos a seguir.](docs/mppt24-escudo-infografico-2026-12-01.webp)
 
-![Infográfico do MPPT24 ESCUDO. Inventário de software de 21 de novembro de 2026, transcrito a seguir.](docs/mppt24-escudo-infografico.png)
-
-[Ver infográfico em tamanho completo](docs/mppt24-escudo-infografico.png)
+[Ver infográfico em tamanho completo](docs/mppt24-escudo-infografico-2026-12-01.webp) · [Consultar inventário em texto](#software-do-escudo-em-texto)
 
 ### Software do ESCUDO em texto
 
-**Ubuntu Server** é o sistema principal. **Arch Linux** é apresentado como ambiente Linux. O inventário de 21 de novembro de 2026 reúne estes componentes documentados:
+**Ubuntu Server** é o sistema principal. **Arch Linux** aparece como ambiente Linux.
 
-- **Rede e segurança.** AdGuard Home, Tailscale, WireGuard, OpenSSH, UFW, Fail2Ban e Suricata.
-- **Web e dados.** Nextcloud, Samba, nginx, Apache, PHP-FPM, MySQL e Redis.
-- **Monitorização e diagnóstico.** Netdata, Prometheus, Grafana, Glances, Cockpit, TShark e tcpdump.
-- **Contentores, IA e aplicações.** Docker, LXD, Ollama, MPPT24IA, Mosquitto, SABnzbd e Wekan.
-- **Cópias, observação e tarefas automáticas.** rsync, MPPT24 CORE, systemd, cron e Escudo Check.
+- **Rede e segurança.** AdGuard Home, Tailscale, WireGuard, OpenSSH, UFW, Fail2Ban, Suricata e AppArmor.
+- **Web e dados.** Nextcloud, Samba, nginx, Apache, PHP-FPM, MySQL, Redis e Voa, a plataforma de vídeo livre.
+- **Monitorização e diagnóstico.** Netdata, Prometheus, Grafana, Glances, Cockpit, TShark, tcpdump e escudo-painel, o painel de terminal de leitura.
+- **Contentores, IA e aplicações.** Docker, LXD, Ollama, MPPT24IA, Mosquitto, SABnzbd, Wekan e Claude Code.
+- **Rede e proteção.** Docker com configuração reforçada e Cockpit protegido pelo Fail2Ban.
+- **Cópias, observação e tarefas automáticas.** rsync para cópias locais, Borg, MPPT24 CORE, systemd, cron e Escudo Check.
 
-O inventário lista os componentes documentados. O estado da imagem refere-se ao conjunto monitorizado nessa data. A cópia de 15 de novembro estava concluída e foram restaurados três ficheiros. O restauro integral ainda estava por validar.
+Em 1 de dezembro, a auditoria do conjunto monitorizado registou **0 unidades em falha, 11 serviços ativos, 5 inativos e 3 discos sem alertas SMART**. O CORE apresentou **7 observadores sem avisos nem erros**.
 
-### Acrescentado depois do inventário
+O Borg faz uma cópia cifrada diária para um segundo computador. O ESCUDO não consegue apagar essas cópias. O **restauro de teste foi confirmado a 30 de novembro**. O **restauro integral continua por validar**.
 
-Entre 21 de novembro e 1 de dezembro de 2026, o ESCUDO ganhou:
+<details>
+<summary>Inventário anterior de 21 de novembro de 2026</summary>
 
-- **Cópias de segurança com Borg.** Uma cópia cifrada por dia para um segundo computador da casa, sem que o servidor consiga apagar cópias antigas. O restauro de um ficheiro foi confirmado a 30 de novembro.
-- **Voa.** Plataforma de vídeo livre e sem publicidade, servida pelo ESCUDO.
-- **Painel de terminal.** O escudo-painel, escrito em Rust e só de leitura, mostra o estado do servidor em tempo real.
-- **Assistente no servidor.** O Claude Code trabalha numa conta própria e separada, só com autorização, e deixa relatórios do que viu e do que mudou.
-- **Docker blindado.** Isolamento de utilizadores, sem ganho de privilégios e com a interface de controlo só local.
-- **Cockpit protegido.** O Fail2Ban passou a bloquear tentativas repetidas de entrada no Cockpit.
+![Infográfico histórico do MPPT24 ESCUDO, inventário de 21 de novembro de 2026.](docs/mppt24-escudo-infografico.png)
+
+Na edição anterior, a cópia de 15 de novembro estava concluída e o teste tinha restaurado três ficheiros.
+
+</details>
 
 ## Materiais antigos neste repositório
 
