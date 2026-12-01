@@ -2,6 +2,8 @@
 
 # Guia de MPPT24OS
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Portal público.
 
 Índice dos projetos e apresentação do ESCUDO.
