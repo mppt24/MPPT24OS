@@ -22,6 +22,22 @@ Resumo visual do âmbito do repositório e dos primeiros passos de leitura.
 
 Edição anterior do inventário, conservada para comparação com a de 1 de dezembro.
 
+## Como ler o estado do ESCUDO
+
+```mermaid
+flowchart TD
+    Servidor["Servidor a funcionar"] --> Observacao["Monitorização e auditoria"]
+    Servidor --> Copia["Cópia diária cifrada com Borg"]
+    Observacao --> Estado["Estado dos serviços e dos discos"]
+    Copia --> Destino["Segundo computador"]
+    Destino --> Teste["Teste de restauro"]
+    Teste --> Prova["Resultado registado separadamente"]
+```
+
+O inventário regista o estado observado numa data. Por exemplo, **0 unidades em falha** descreve o conjunto monitorizado. Uma cópia concluída regista que a tarefa de cópia terminou. O teste de restauro verifica, separadamente, se foi possível recuperar dados.
+
+**Onde confirmar:** o inventário de 1 de dezembro regista o teste de restauro de 30 de novembro e indica que o restauro integral continua por validar. O [guia de leitura dos registos](../GUIA.md#como-ler-um-registo-do-escudo) traz mais exemplos.
+
 ## Mapa do repositório
 
 [![Mapa de navegação com os pontos de entrada descritos a seguir.](mapa-do-repositorio.png)](mapa-do-repositorio.png)
