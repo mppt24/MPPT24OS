@@ -1,51 +1,60 @@
 # Arquivo visual · MPPT24OS
 
-Projetos MPPT24 e inventários do servidor ESCUDO.
+Projetos MPPT24 e demonstrações públicas com dados fictícios.
 
-**Estado:** Portal público.
+## Cenário ilustrado do ESCUDO
 
-## Inventário do ESCUDO de 1 de dezembro de 2026
+[![Três etapas fictícias: observar um serviço, indicar dados em falta e comparar um ficheiro recuperado.](mppt24-escudo-infografico.png)](mppt24-escudo-infografico.png)
 
-[![Inventário do ESCUDO de 1 de dezembro de 2026](mppt24-escudo-infografico-2026-12-01.webp)](mppt24-escudo-infografico-2026-12-01.webp)
-
-Mostra o software documentado, as contagens do conjunto monitorizado e o estado dos restauros. Consulta a [transcrição](../README.md#software-do-escudo-em-texto).
+A [descrição em texto](../README.md#software-do-escudo-em-texto) explica o resultado de cada etapa.
 
 ## Infográfico do guia
 
-[![Infográfico do guia](guia-visual.png)](guia-visual.png)
+[![Infográfico do guia público do MPPT24OS.](guia-visual.png)](guia-visual.png)
 
-Resumo visual do âmbito do repositório e dos primeiros passos de leitura.
+Mostra onde começar e como ler as verificações dos projetos.
 
-## Inventário histórico do ESCUDO de 21 de novembro de 2026
-
-[![Inventário histórico do ESCUDO de 21 de novembro de 2026](mppt24-escudo-infografico.png)](mppt24-escudo-infografico.png)
-
-Edição anterior do inventário, conservada para comparação com a de 1 de dezembro.
-
-## Como ler o estado do ESCUDO
+## Como ler um teste do ESCUDO
 
 ```mermaid
 flowchart TD
-    Servidor["Servidor a funcionar"] --> Observacao["Monitorização e auditoria"]
-    Servidor --> Copia["Cópia diária cifrada com Borg"]
-    Observacao --> Estado["Estado dos serviços e dos discos"]
-    Copia --> Destino["Segundo computador"]
-    Destino --> Teste["Teste de restauro"]
-    Teste --> Prova["Resultado registado separadamente"]
+    Dados["Ficheiro de exemplo"] --> Copia["Criar cópia"]
+    Copia --> Teste["Recuperar para uma pasta de teste"]
+    Teste --> Comparar{"O conteúdo coincide?"}
+    Comparar -->|Sim| OK["Recuperação da amostra confirmada"]
+    Comparar -->|Não| Falha["Investigar a diferença"]
 ```
 
-O inventário regista o estado observado numa data. Por exemplo, **0 unidades em falha** descreve o conjunto monitorizado. Uma cópia concluída regista que a tarefa de cópia terminou. O teste de restauro verifica, separadamente, se foi possível recuperar dados.
+Uma cópia concluída indica que a tarefa de cópia terminou. Um teste de restauro permite confirmar se a amostra foi recuperada e se o conteúdo coincide. O ensaio abaixo usa apenas um ficheiro criado numa pasta temporária. Podes corrê-lo com Python 3, sem rede nem permissões administrativas.
 
-**Onde confirmar:** o inventário de 1 de dezembro regista o teste de restauro de 30 de novembro e indica que o restauro integral continua por validar. O [guia de leitura dos registos](../GUIA.md#como-ler-um-registo-do-escudo) traz mais exemplos.
+```python
+from hashlib import sha256
+from pathlib import Path
+from shutil import copyfile
+from tempfile import TemporaryDirectory
+
+with TemporaryDirectory() as pasta:
+    raiz = Path(pasta)
+    origem = raiz / "exemplo.txt"
+    copia = raiz / "copia.txt"
+    recuperado = raiz / "recuperado.txt"
+    origem.write_text("Amostra de demonstração\n", encoding="utf-8")
+    copyfile(origem, copia)
+    copyfile(copia, recuperado)
+    original = sha256(origem.read_bytes()).hexdigest()
+    teste = sha256(recuperado.read_bytes()).hexdigest()
+    assert original == teste
+    print("OK · conteúdo recuperado igual ao original")
+```
+
+**Resultado esperado:** `OK · conteúdo recuperado igual ao original`. O resultado comprova a comparação desta amostra. A [verificação automática do repositório](https://github.com/mppt24/MPPT24OS/actions/workflows/ci.yml) testa também a recuperação de uma cópia temporária do próprio repositório Git.
 
 ## Mapa do repositório
 
-[![Mapa de navegação com os pontos de entrada descritos a seguir.](mapa-do-repositorio.png)](mapa-do-repositorio.png)
+[![Mapa de navegação do portal, dos guias e do exemplo do ESCUDO.](mapa-do-repositorio.png)](mapa-do-repositorio.png)
 
-Diagrama editorial preparado a partir dos ficheiros versionados. As ligações a seguir reproduzem o percurso em texto.
+- [Portal](../README.md) · Projetos e pontos de entrada.
+- [Catálogo](guias.json) · Lista estruturada dos guias públicos.
+- [ESCUDO](mppt24-escudo-infografico.png) · Exemplo de monitorização e restauro.
 
-- [Portal](../README.md) · Projetos e inventário em texto.
-- [Catálogo](../docs/guias.json) · Lista estruturada dos guias públicos.
-- [ESCUDO](../docs/mppt24-escudo-infografico-2026-12-01.webp) · Inventário de 1 de dezembro de 2026.
-
-[Voltar ao guia](../GUIA.md) · [Apresentação do repositório](../README.md)
+[Voltar ao guia](../GUIA.md)

@@ -8,11 +8,11 @@
 
 Índice dos projetos e apresentação do ESCUDO.
 
-[Ver os 16 guias públicos](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Ler o inventário do ESCUDO em texto](README.md#software-do-escudo-em-texto)
+[Ver os 16 guias públicos](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Ler o exemplo do ESCUDO em texto](README.md#software-do-escudo-em-texto)
 
 ## Onde começar
 
-Escolhe no [catálogo de projetos](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) ou abre os [exemplos de registos do ESCUDO](#como-ler-um-registo-do-escudo). Para ver o servidor sem instalar software, abre o [infográfico do ESCUDO](README.md#mppt24-escudo).
+Escolhe no [catálogo de projetos](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) ou abre os [exemplos de registos do ESCUDO](#como-ler-um-registo-do-escudo). Para ver como funciona a monitorização e o restauro, abre o [exemplo ilustrado do ESCUDO](README.md#mppt24-escudo).
 
 ## Como confirmar
 
@@ -32,9 +32,9 @@ Lê pela ordem **resultado**, **etapa** e **detalhe**. Para investigar uma falha
 
 ## Cuidados
 
-O ensaio do Git usa ficheiros temporários. O arquivo histórico e as cópias de segurança do ESCUDO têm percursos próprios. A data do infográfico indica quando o estado foi observado.
+O ensaio do Git usa ficheiros temporários. Os resultados do infográfico são fictícios. Para experimentar uma comparação de conteúdo, usa o [ensaio local com dados de exemplo](docs/arquivo-visual.md#como-ler-um-teste-do-escudo).
 
-O [infográfico do ESCUDO](docs/mppt24-escudo-infografico.png) mostra o estado observado na data indicada no README.
+O [infográfico do ESCUDO](docs/mppt24-escudo-infografico.png) mostra um cenário fictício de monitorização e recuperação.
 
 ## Como ler um registo do ESCUDO
 

@@ -10,7 +10,7 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 - **Ver quatro demonstrações com dados fictícios.** Organização de um projeto, GitHub Desktop, Rust no Termux e leitura de um relatório CORE. [Abrir as demonstrações](docs/demonstracoes-publicas.md)
 
-- **Ver o software do servidor doméstico.** O infográfico do ESCUDO pode ser visto diretamente nesta página. [Ver o MPPT24 ESCUDO](#mppt24-escudo)
+- **Perceber como funciona a monitorização e o restauro.** Vê um cenário fictício inspirado nas funções do projeto. [Ver o exemplo do ESCUDO](#mppt24-escudo)
 - **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
 - **Perceber como se observa um sistema Linux.** O CORE tem código, documentação, testes e um instalador local validado. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
 
@@ -33,35 +33,23 @@ Uma versão entra na lista de entregas publicadas quando está validada e a vers
 
 ## MPPT24 ESCUDO
 
-O ESCUDO reúne proteção de rede, serviços privados, monitorização e cópias de segurança. A edição de **1 de dezembro de 2026** apresenta o inventário e o estado observado nessa data. Consulta os [exemplos de registos do ESCUDO](GUIA.md#como-ler-um-registo-do-escudo) para interpretar esses resultados.
+O projeto junta proteção de rede, monitorização e recuperação de dados. O cenário abaixo demonstra essas funções com dados fictícios e pode ser lido sem acesso a um servidor.
 
-![Infográfico do MPPT24 ESCUDO de 1 de dezembro de 2026. A lista de software, os resultados da monitorização e o estado dos restauros estão transcritos a seguir.](docs/mppt24-escudo-infografico-2026-12-01.webp)
+![Infográfico do ESCUDO com três etapas simuladas: observar um serviço, assinalar dados em falta e comparar um ficheiro recuperado.](docs/mppt24-escudo-infografico.png)
 
-[Ver infográfico em tamanho completo](docs/mppt24-escudo-infografico-2026-12-01.webp) · [Consultar inventário em texto](#software-do-escudo-em-texto)
+[Ver infográfico em tamanho completo](docs/mppt24-escudo-infografico.png) · [Ler o exemplo em texto](#software-do-escudo-em-texto)
 
 ### Software do ESCUDO em texto
 
-**Ubuntu Server** é o sistema principal. **Arch Linux** aparece como ambiente Linux.
+Neste cenário, as ferramentas são agrupadas pela sua função.
 
-- **Rede e segurança.** AdGuard Home, Tailscale, WireGuard, OpenSSH, UFW, Fail2Ban, Suricata e AppArmor.
-- **Web e dados.** Nextcloud, Samba, nginx, Apache, PHP-FPM, MySQL, Redis e Voa, a plataforma de vídeo livre.
-- **Monitorização e diagnóstico.** Netdata, Prometheus, Grafana, Glances, Cockpit, TShark, tcpdump e escudo-painel, o painel de terminal de leitura.
-- **Contentores, IA e aplicações.** Docker, LXD, Ollama, MPPT24IA, Mosquitto, SABnzbd, Wekan e Claude Code.
-- **Rede e proteção.** Docker com configuração reforçada e Cockpit protegido pelo Fail2Ban.
-- **Cópias, observação e tarefas automáticas.** rsync para cópias locais, Borg, MPPT24 CORE, systemd, cron e Escudo Check.
+| Função | Exemplo fictício | Como interpretar o resultado |
+| --- | --- | --- |
+| Proteção de acesso | O serviço de exemplo recusa um pedido sem permissão. | A política foi aplicada ao pedido ensaiado. |
+| Monitorização | Um serviço responde, mas um sensor deixou de enviar resultados. | Há prova de que o serviço respondeu. Para o sensor, faltam dados. |
+| Cópia e restauro | Um ficheiro de ensaio foi recuperado para uma pasta de teste. | Uma soma SHA-256 igual indica que o conteúdo do ficheiro ensaiado coincide com o original. |
 
-Em 1 de dezembro, a auditoria do conjunto monitorizado registou **0 unidades em falha, 11 serviços ativos, 5 inativos e 3 discos sem alertas SMART**. O CORE apresentou **7 observadores sem avisos nem erros**.
-
-O Borg faz uma cópia cifrada diária para um segundo computador. O ESCUDO não consegue apagar essas cópias. O **restauro de teste foi confirmado a 30 de novembro**. O **restauro integral continua por validar**.
-
-<details>
-<summary>Inventário anterior de 21 de novembro de 2026</summary>
-
-![Infográfico histórico do MPPT24 ESCUDO, inventário de 21 de novembro de 2026.](docs/mppt24-escudo-infografico.png)
-
-Na edição anterior, a cópia de 15 de novembro estava concluída e o teste tinha restaurado três ficheiros.
-
-</details>
+O [arquivo visual](docs/arquivo-visual.md#como-ler-um-teste-do-escudo) inclui um ensaio repetível que cria os próprios dados de exemplo e compara o ficheiro recuperado. O [guia de leitura dos registos](GUIA.md#como-ler-um-registo-do-escudo) explica como distinguir o resultado da cópia da prova de recuperação.
 
 ## Materiais antigos neste repositório
 
