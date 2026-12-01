@@ -1,0 +1,48 @@
+# Demonstrações públicas MPPT24
+
+Quatro exemplos fictícios para perceber o que cada projeto ensina. Podes ler todos os exemplos no navegador, sem conta, instalação ou ligação a um servidor.
+
+| Demonstração | O que se vê |
+| --- | --- |
+| [Organizar um projeto](#organizar-um-projeto) | Um objetivo, um ficheiro e uma forma de verificar o resultado |
+| [GitHub Desktop](#github-desktop) | Uma alteração de exemplo, um commit e a sua entrada no histórico |
+| [Rust no Termux](#rust-no-termux) | Um registo simulado de verificação do ambiente |
+| [MPPT24 CORE](#mppt24-core) | Uma observação e a explicação do estado resultante |
+
+## Organizar um projeto
+
+Imagina um inventário pessoal de livros. O objetivo é conseguir encontrar um livro pelo seu título.
+
+- **Ficheiro de exemplo.** `livros.txt` contém uma única entrada, «Livro A».
+- **Alteração.** Acrescentar «Livro B» e registar a mudança como «Adicionar segundo livro».
+- **Verificação.** A lista passa a mostrar os dois títulos. O resumo da mudança permite perceber o que aconteceu.
+
+## GitHub Desktop
+
+Numa pasta de ensaio fictícia, um ficheiro chamado `exemplo.txt` passa de «Rascunho» para «Texto revisto». A vista **Changes** apresenta a linha alterada. O commit «Rever frase de exemplo» aparece depois em **History**. A primeira vista responde à pergunta «o que mudei?» e a segunda a «o que ficou registado?».
+
+## Rust no Termux
+
+O exemplo seguinte ilustra como descrever o resultado de uma verificação no Android.
+
+| Verificação simulada | Resultado de exemplo | Interpretação |
+| --- | --- | --- |
+| O compilador responde? | Sim | O compilador está disponível no ambiente de ensaio. |
+| O gestor de projetos responde? | Sim | A ferramenta de gestão de projetos está disponível. |
+| Foi verificado um programa completo? | Por testar | Falta compilar e executar um programa de exemplo. |
+
+A documentação da [edição pública de Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) identifica o canal oficial e o estado do módulo.
+
+## MPPT24 CORE
+
+```mermaid
+flowchart TD
+    Dados["Recolher observações fictícias"] --> Validar["Verificar se os dados estão completos"]
+    Validar --> Disponivel{"Há dados suficientes?"}
+    Disponivel -->|Sim| OK["Relatar o resultado observado"]
+    Disponivel -->|Não| UNKNOWN["Indicar o que falta verificar"]
+```
+
+Num exemplo fictício, o observador da memória devolve dados suficientes e o da rede não consegue recolher um resultado. O relatório pode apresentar `OK` para a memória e `UNKNOWN` para a rede, com uma explicação para cada estado. O quadro resume a ideia do processo. O [arquivo visual do CORE público](https://github.com/mppt24/mppt24-core/blob/main/docs/arquivo-visual.md#como-funciona-o-core) mostra o percurso completo.
+
+[Voltar ao guia do portal](../GUIA.md)

@@ -8,6 +8,8 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 ### Publicado
 
+- **Ver quatro demonstrações com dados fictícios.** Organização de um projeto, GitHub Desktop, Rust no Termux e leitura de um relatório CORE. [Abrir as demonstrações](docs/demonstracoes-publicas.md)
+
 - **Ver o software do servidor doméstico.** O infográfico do ESCUDO pode ser visto diretamente nesta página. [Ver o MPPT24 ESCUDO](#mppt24-escudo)
 - **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
 - **Perceber como se observa um sistema Linux.** O CORE tem código, documentação, testes e um instalador local validado. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
