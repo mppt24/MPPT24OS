@@ -10,13 +10,13 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 - **Ver o software do servidor doméstico.** O infográfico do ESCUDO pode ser visto diretamente nesta página. [Ver o MPPT24 ESCUDO](#mppt24-escudo)
 - **Experimentar uma aplicação local.** O AGI Absoluta é um protótipo de chat com calculadora e conversor. O guia indica o que precisas, como abrir a página e o resultado a esperar. [Experimentar o AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
-- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação e testes. O instalador público está em preparação. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
+- **Perceber como se observa um sistema Linux.** O CORE tem código, documentação, testes e um instalador local validado. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
 
 [Guias dos 16 repositórios públicos](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Como ler registos e confirmar testes](GUIA.md#como-ler-os-registos)
 
 ### Em evolução
 
-- MPPT24 CORE · Empacotamento e instalador público.
+- MPPT24 CORE · Empacotamento e instalação automática em produção.
 - [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup) · Rotinas de configuração e atualização.
 - [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) · Verificação do ambiente e instalador.
 - [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap) · Documentação e preparação do arranque dos componentes.
