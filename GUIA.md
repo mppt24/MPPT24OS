@@ -2,7 +2,7 @@
 
 # Guia de MPPT24OS
 
-[Arquivo visual com legendas](docs/arquivo-visual.md)
+[Arquivo visual com legendas](docs/arquivo-visual.md) · [Demonstrações com dados fictícios](docs/demonstracoes-publicas.md)
 
 **Estado:** Portal público.
 
