@@ -28,29 +28,53 @@ jobs:
           from urllib.parse import unquote, urlsplit
           
           root = Path.cwd().resolve()
-          readme = root / "README.md"
           errors = []
-          
-          for doc in ("README.md", "GUIA.md"):
-              markdown = (root / doc).read_text(encoding="utf-8")
+          guide_text = (root / "GUIA.md").read_text(encoding="utf-8")
+          demo_index = (root / "docs" / "demonstracoes-publicas.md").read_text(encoding="utf-8")
+          demos = sorted(path for path in (root / "docs" / "demos").iterdir() if path.is_dir())
+          required_images = [
+              ("README.md", "docs/mppt24-escudo-infografico.png"),
+              ("GUIA.md", "docs/guia-visual.png"),
+          ]
+
+          if not demos:
+              errors.append("O catálogo está sem demonstrações.")
+          for demo in demos:
+              relative = demo.relative_to(root).as_posix()
+              for page in ("GUIA.md", "arquivo-visual.md"):
+                  if not (demo / page).is_file():
+                      errors.append(f"Página da demonstração em falta: {relative}/{page}")
+                  if f"]({relative}/{page})" not in guide_text:
+                      errors.append(f"Demonstração sem ligação no catálogo: {relative}/{page}")
+                  if f"](demos/{demo.name}/{page})" not in demo_index:
+                      errors.append(f"Demonstração sem ligação no índice: {relative}/{page}")
+              required_images.extend(
+                  (f"{relative}/arquivo-visual.md", image)
+                  for image in ("infografico.png", "ficha.png")
+              )
+
+          documents = [root / "README.md", root / "GUIA.md", *sorted((root / "docs").rglob("*.md"))]
+          for doc in documents:
+              markdown = doc.read_text(encoding="utf-8")
+              markdown = re.sub(r"```[^\n]*\n[\s\S]*?\n```", "", markdown)
               for target in re.findall(r"\]\(([^\s)]+)\)", markdown):
                   url = urlsplit(target)
                   if url.scheme or url.netloc or not url.path:
                       continue
-                  destination = (root / unquote(url.path)).resolve()
+                  destination = (doc.parent / unquote(url.path)).resolve()
                   if not destination.is_relative_to(root) or not destination.exists():
-                      errors.append(f"Ligação local inválida em {doc}: {target}")
+                      errors.append(f"Ligação local inválida em {doc.relative_to(root)}: {target}")
 
-          for doc, image in (
-              ("README.md", "docs/mppt24-escudo-infografico.png"),
-              ("GUIA.md", "docs/guia-visual.png"),
-          ):
-              markdown = (root / doc).read_text(encoding="utf-8")
+          for doc, image in required_images:
+              markdown_path = root / doc
+              if not markdown_path.is_file():
+                  continue
+              markdown = markdown_path.read_text(encoding="utf-8")
               if not re.search(r"!\[[^\]]+\]\(" + re.escape(image) + r"\)", markdown):
                   errors.append(f"Falta o infográfico em {doc}: {image}")
 
               try:
-                  with (root / image).open("rb") as file:
+                  with (markdown_path.parent / image).open("rb") as file:
                       header = file.read(24)
                   if len(header) != 24 or header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR":
                       errors.append(f"Ficheiro PNG inválido: {image}")
@@ -60,7 +84,6 @@ jobs:
                   errors.append(f"Não foi possível ler o infográfico: {error}")
 
           catalog = json.loads((root / "docs" / "guias.json").read_text(encoding="utf-8"))
-          guide_text = (root / "GUIA.md").read_text(encoding="utf-8")
           if catalog.get("schema_version") != 1 or not catalog.get("projects"):
               errors.append("Versão ou lista de projetos inválida no catálogo.")
           else:
@@ -75,6 +98,7 @@ jobs:
                       not project["guide"].startswith(prefix)
                       or not project["guide"].endswith("/GUIA.md")
                       or project["guide"] not in guide_text
+                      or project["guide"].removesuffix("/GUIA.md") + "/docs/arquivo-visual.md" not in guide_text
                       or not project["infographic"].startswith(prefix)
                       or not project["infographic"].endswith("/docs/guia-visual.png")
                   ):

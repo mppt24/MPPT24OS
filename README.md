@@ -8,6 +8,8 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 
 ### Ver no navegador
 
+- **Primeira visita.** Segue um exemplo desde a explicação visual até ao pull request que a publicou. [Fazer a visita guiada](docs/demonstracoes-publicas.md#visita-guiada)
+
 - **Monitorização e restauro.** Vê o que um estado de serviço indica e como se confirma que um ficheiro foi recuperado. [Ver o cenário ilustrado do ESCUDO](#mppt24-escudo)
 - **Quatro demonstrações com dados fictícios.** Organizar um projeto, registar uma alteração no GitHub Desktop, interpretar um ensaio de Rust no Termux e ler um relatório do CORE. [Abrir as demonstrações](docs/demonstracoes-publicas.md)
 
