@@ -51,6 +51,17 @@ O ESCUDO reúne proteção de rede, serviços privados, monitorização e cópia
 
 O inventário lista os componentes documentados. O estado da imagem refere-se ao conjunto monitorizado nessa data. A cópia de 15 de novembro estava concluída e foram restaurados três ficheiros. O restauro integral ainda estava por validar.
 
+### Acrescentado depois do inventário
+
+Entre 21 de novembro e 1 de dezembro de 2026, o ESCUDO ganhou:
+
+- **Cópias de segurança com Borg.** Uma cópia cifrada por dia para um segundo computador da casa, sem que o servidor consiga apagar cópias antigas. O restauro de um ficheiro foi confirmado a 30 de novembro.
+- **Voa.** Plataforma de vídeo livre e sem publicidade, servida pelo ESCUDO.
+- **Painel de terminal.** O escudo-painel, escrito em Rust e só de leitura, mostra o estado do servidor em tempo real.
+- **Assistente no servidor.** O Claude Code trabalha numa conta própria e separada, só com autorização, e deixa relatórios do que viu e do que mudou.
+- **Docker blindado.** Isolamento de utilizadores, sem ganho de privilégios e com a interface de controlo só local.
+- **Cockpit protegido.** O Fail2Ban passou a bloquear tentativas repetidas de entrada no Cockpit.
+
 ## Materiais antigos neste repositório
 
 As pastas antigas guardam apontamentos, cópias de apresentações e uma maquete. Se chegaste pelo separador **Code** e abriste uma dessas pastas, o guia indica o projeto atual correspondente. [Encontrar o projeto atual a partir de uma pasta antiga](GUIA.md#materiais-antigos)
