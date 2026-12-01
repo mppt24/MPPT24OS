@@ -16,7 +16,7 @@ Projetos Linux para proteger uma rede doméstica, acompanhar a saúde de um serv
 - **AGI Absoluta.** Experimenta um protótipo de chat local com calculadora, conversor de unidades e respostas por tema. [Ver exemplos do chat](https://github.com/mppt24/mppt24-agi-absoluta#exemplos-do-chat) · [Instalar e experimentar](https://github.com/mppt24/mppt24-agi-absoluta#experimentar)
 - **MPPT24 CORE.** Corre o sistema de observação Linux num ambiente isolado e consulta os resultados dos testes. [Primeiros passos no CORE](https://github.com/mppt24/mppt24-core#primeiros-passos)
 
-[Ver os 16 projetos, os seus guias e as imagens](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Aprender a ler os resultados dos testes](GUIA.md#como-ler-os-registos)
+[Ver o catálogo completo: 16 repositórios e 4 demonstrações](GUIA.md#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Aprender a ler os resultados dos testes](GUIA.md#como-ler-os-registos)
 
 ### Em evolução
 

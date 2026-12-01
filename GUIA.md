@@ -8,7 +8,7 @@
 
 Índice dos projetos e apresentação do ESCUDO.
 
-[Ver os 16 guias públicos](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Ler o exemplo do ESCUDO em texto](README.md#software-do-escudo-em-texto)
+[Ver os 20 itens do catálogo](#guias-dos-reposit%C3%B3rios-p%C3%BAblicos) · [Ler o exemplo do ESCUDO em texto](README.md#software-do-escudo-em-texto)
 
 ## Onde começar
 
@@ -51,7 +51,7 @@ Os exemplos abaixo são fictícios. No servidor, confirma sempre a hora, a orige
 
 ## Guias dos repositórios públicos
 
-O catálogo reúne os **16 repositórios públicos**. O nome de cada projeto abre o seu guia. A ligação **Imagens e legendas** abre o arquivo desse projeto. Para ver exemplos que correm ou se leem no navegador, começa pelas [demonstrações públicas](docs/demonstracoes-publicas.md).
+O catálogo tem **20 entradas públicas**: 16 repositórios e quatro edições demonstrativas. O nome abre o guia. A ligação **Imagens e legendas** abre o arquivo visual de cada entrada.
 
 ### Começar e experimentar
 
@@ -77,6 +77,15 @@ O catálogo reúne os **16 repositórios públicos**. O nome de cada projeto abr
 - [Teste SSH](https://github.com/mppt24/teste-ssh/blob/main/GUIA.md) — Repositório de teste. [Imagens e legendas](https://github.com/mppt24/teste-ssh/blob/main/docs/arquivo-visual.md)
 - [LOIC](https://github.com/mppt24/LOIC/blob/master/GUIA.md) — Histórico e proveniência do fork. [Imagens e legendas](https://github.com/mppt24/LOIC/blob/master/docs/arquivo-visual.md)
 - [Slowloris](https://github.com/mppt24/slowloris/blob/master/GUIA.md) — Histórico e proveniência do fork. [Imagens e legendas](https://github.com/mppt24/slowloris/blob/master/docs/arquivo-visual.md)
+
+### Edições demonstrativas com dados fictícios
+
+Estas quatro edições podem ser lidas no navegador, sem conta, instalação ou acesso a um servidor.
+
+- [MPPT · Organizar um projeto](docs/demos/organizar-projeto/GUIA.md) — Um inventário fictício de livros, com um objetivo e uma verificação simples. [Imagens e legendas](docs/demos/organizar-projeto/arquivo-visual.md)
+- [GitHub Desktop · Exercício](docs/demos/github-desktop/GUIA.md) — Uma alteração fictícia num ficheiro e o seu registo no histórico. [Imagens e legendas](docs/demos/github-desktop/arquivo-visual.md)
+- [Rust no Termux · Ensaio](docs/demos/rust-no-termux/GUIA.md) — Um exemplo de como ler e registar o resultado de uma verificação. [Imagens e legendas](docs/demos/rust-no-termux/arquivo-visual.md)
+- [MPPT24 CORE · Ler um relatório](docs/demos/ler-relatorio-core/GUIA.md) — Um relatório fictício que distingue uma observação concluída de dados em falta. [Imagens e legendas](docs/demos/ler-relatorio-core/arquivo-visual.md)
 
 O [catálogo JSON](docs/guias.json) contém as mesmas ligações num formato que outras ferramentas podem ler.
 
