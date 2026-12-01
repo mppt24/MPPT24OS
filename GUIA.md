@@ -51,30 +51,32 @@ Os exemplos abaixo são fictícios. No servidor, confirma sempre a hora, a orige
 
 ## Guias dos repositórios públicos
 
+O catálogo reúne os **16 repositórios públicos**. O nome de cada projeto abre o seu guia. A ligação **Imagens e legendas** abre o arquivo desse projeto. Para ver exemplos que correm ou se leem no navegador, começa pelas [demonstrações públicas](docs/demonstracoes-publicas.md).
+
 ### Começar e experimentar
 
-- [MPPT24](https://github.com/mppt24/mppt24/blob/main/GUIA.md) — Escolher um percurso a partir do perfil.
-- [MPPT24OS](https://github.com/mppt24/MPPT24OS/blob/main/GUIA.md) — Índice dos projetos e explicação dos registos do ESCUDO.
-- [MPPT24 CORE](https://github.com/mppt24/mppt24-core/blob/main/GUIA.md) — Entender os relatórios e correr os testes da base validada.
-- [MPPT24 AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta/blob/main/GUIA.md) — Experimentar o chat local, a calculadora e as conversões.
-- [AI Hub Publish](https://github.com/mppt24/ai-hub-publish/blob/main/GUIA.md) — Testar a resposta da API local. Em avaliação.
-- [AI Hub](https://github.com/mppt24/ai-hub/blob/main/GUIA.md) — Consultar o código e chegar ao guia de teste. Em avaliação.
+- [MPPT24](https://github.com/mppt24/mppt24/blob/main/GUIA.md) — Escolher um percurso a partir do perfil. [Imagens e legendas](https://github.com/mppt24/mppt24/blob/main/docs/arquivo-visual.md)
+- [MPPT24OS](https://github.com/mppt24/MPPT24OS/blob/main/GUIA.md) — Índice dos projetos e explicação dos registos do ESCUDO. [Imagens e legendas](https://github.com/mppt24/MPPT24OS/blob/main/docs/arquivo-visual.md)
+- [MPPT24 CORE](https://github.com/mppt24/mppt24-core/blob/main/GUIA.md) — Entender os relatórios e correr os testes da base validada. [Imagens e legendas](https://github.com/mppt24/mppt24-core/blob/main/docs/arquivo-visual.md)
+- [MPPT24 AGI Absoluta](https://github.com/mppt24/mppt24-agi-absoluta/blob/main/GUIA.md) — Experimentar o chat local, a calculadora e as conversões. [Imagens e legendas](https://github.com/mppt24/mppt24-agi-absoluta/blob/main/docs/arquivo-visual.md)
+- [AI Hub Publish](https://github.com/mppt24/ai-hub-publish/blob/main/GUIA.md) — Testar a resposta da API local. Em avaliação. [Imagens e legendas](https://github.com/mppt24/ai-hub-publish/blob/main/docs/arquivo-visual.md)
+- [AI Hub](https://github.com/mppt24/ai-hub/blob/main/GUIA.md) — Consultar o código e chegar ao guia de teste. Em avaliação. [Imagens e legendas](https://github.com/mppt24/ai-hub/blob/main/docs/arquivo-visual.md)
 
 ### Acompanhar o trabalho em curso
 
-- [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap/blob/main/GUIA.md) — Preparação do arranque dos componentes.
-- [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup/blob/main/GUIA.md) — Esboços das rotinas de configuração e atualização.
-- [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer/blob/main/GUIA.md) — Esboços da verificação do ambiente e da instalação.
+- [MPPT24 Bootstrap](https://github.com/mppt24/mppt24-bootstrap/blob/main/GUIA.md) — Preparação do arranque dos componentes. [Imagens e legendas](https://github.com/mppt24/mppt24-bootstrap/blob/main/docs/arquivo-visual.md)
+- [Configuração do servidor](https://github.com/mppt24/mppt24-server-setup/blob/main/GUIA.md) — Esboços das rotinas de configuração e atualização. [Imagens e legendas](https://github.com/mppt24/mppt24-server-setup/blob/main/docs/arquivo-visual.md)
+- [Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer/blob/main/GUIA.md) — Esboços da verificação do ambiente e da instalação. [Imagens e legendas](https://github.com/mppt24/rustlinux-termux-installer/blob/main/docs/arquivo-visual.md)
 
 ### Consultar conceitos, histórico e proveniência
 
-- [MPPT24 AGI Computer](https://github.com/mppt24/mppt24-agi-computer/blob/main/GUIA.md) — Conceito publicado.
-- [RustLinux MPPT24](https://github.com/mppt24/RustLinux-mppt24/blob/main/GUIA.md) — Maquete publicada.
-- [MPPT24OS · Arquivo](https://github.com/mppt24/MPPT24OS-Backup-2025-08-09/blob/main/GUIA.md) — Cópia de 9 de agosto de 2025.
-- [mpptOS](https://github.com/mppt24/mpptOS/blob/master/GUIA.md) — Registo inicial.
-- [Teste SSH](https://github.com/mppt24/teste-ssh/blob/main/GUIA.md) — Repositório de teste.
-- [LOIC](https://github.com/mppt24/LOIC/blob/master/GUIA.md) — Histórico e proveniência do fork.
-- [Slowloris](https://github.com/mppt24/slowloris/blob/master/GUIA.md) — Histórico e proveniência do fork.
+- [MPPT24 AGI Computer](https://github.com/mppt24/mppt24-agi-computer/blob/main/GUIA.md) — Conceito publicado. [Imagens e legendas](https://github.com/mppt24/mppt24-agi-computer/blob/main/docs/arquivo-visual.md)
+- [RustLinux MPPT24](https://github.com/mppt24/RustLinux-mppt24/blob/main/GUIA.md) — Maquete publicada. [Imagens e legendas](https://github.com/mppt24/RustLinux-mppt24/blob/main/docs/arquivo-visual.md)
+- [MPPT24OS · Arquivo](https://github.com/mppt24/MPPT24OS-Backup-2025-08-09/blob/main/GUIA.md) — Arquivo histórico e demonstração fictícia de cópia e restauro. [Imagens e legendas](https://github.com/mppt24/MPPT24OS-Backup-2025-08-09/blob/main/docs/arquivo-visual.md)
+- [mpptOS](https://github.com/mppt24/mpptOS/blob/master/GUIA.md) — Registo inicial. [Imagens e legendas](https://github.com/mppt24/mpptOS/blob/master/docs/arquivo-visual.md)
+- [Teste SSH](https://github.com/mppt24/teste-ssh/blob/main/GUIA.md) — Repositório de teste. [Imagens e legendas](https://github.com/mppt24/teste-ssh/blob/main/docs/arquivo-visual.md)
+- [LOIC](https://github.com/mppt24/LOIC/blob/master/GUIA.md) — Histórico e proveniência do fork. [Imagens e legendas](https://github.com/mppt24/LOIC/blob/master/docs/arquivo-visual.md)
+- [Slowloris](https://github.com/mppt24/slowloris/blob/master/GUIA.md) — Histórico e proveniência do fork. [Imagens e legendas](https://github.com/mppt24/slowloris/blob/master/docs/arquivo-visual.md)
 
 O [catálogo JSON](docs/guias.json) contém as mesmas ligações num formato que outras ferramentas podem ler.
 
