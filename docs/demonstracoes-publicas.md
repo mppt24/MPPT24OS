@@ -11,6 +11,8 @@ Quatro exemplos fictícios para perceber o que cada projeto ensina. Podes ler to
 
 ## Organizar um projeto
 
+[Guia da demonstração](demos/organizar-projeto/GUIA.md) · [Imagens e legendas](demos/organizar-projeto/arquivo-visual.md)
+
 Imagina um inventário pessoal de livros. O objetivo é conseguir encontrar um livro pelo seu título.
 
 - **Ficheiro de exemplo.** `livros.txt` contém uma única entrada, «Livro A».
@@ -19,9 +21,13 @@ Imagina um inventário pessoal de livros. O objetivo é conseguir encontrar um l
 
 ## GitHub Desktop
 
+[Guia da demonstração](demos/github-desktop/GUIA.md) · [Imagens e legendas](demos/github-desktop/arquivo-visual.md)
+
 Numa pasta de ensaio fictícia, um ficheiro chamado `exemplo.txt` passa de «Rascunho» para «Texto revisto». A vista **Changes** apresenta a linha alterada. O commit «Rever frase de exemplo» aparece depois em **History**. A primeira vista responde à pergunta «o que mudei?» e a segunda a «o que ficou registado?».
 
 ## Rust no Termux
+
+[Guia da demonstração](demos/rust-no-termux/GUIA.md) · [Imagens e legendas](demos/rust-no-termux/arquivo-visual.md)
 
 O exemplo seguinte ilustra como descrever o resultado de uma verificação no Android.
 
@@ -34,6 +40,8 @@ O exemplo seguinte ilustra como descrever o resultado de uma verificação no An
 A documentação da [edição pública de Rust no Termux](https://github.com/mppt24/rustlinux-termux-installer) identifica o canal oficial e o estado do módulo.
 
 ## MPPT24 CORE
+
+[Guia da demonstração](demos/ler-relatorio-core/GUIA.md) · [Imagens e legendas](demos/ler-relatorio-core/arquivo-visual.md)
 
 ```mermaid
 flowchart TD
